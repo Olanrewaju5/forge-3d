@@ -3,13 +3,8 @@ import { Calligraph } from "calligraph";
 
 const MODULES = [
   {
-    id: 1,
-    code: "M01",
-    title: "Concept Development",
-    tag: "Foundation",
-    tagColor: "#F5A623",
-    duration: "~3 hrs",
-    difficulty: "Beginner",
+    id: 1, code: "M01", title: "Concept Development", tag: "Foundation",
+    duration: "~3 hrs", difficulty: "Beginner",
     description: "Create strong 2D references for the entire character pipeline. Learn to generate core ideas, refine into a clean production-ready concept, split the character into parts, and prepare additional views for accurate 3D generation.",
     highlight: "This stage saves time on every step that follows and gives a clear visual foundation for the full workflow.",
     tools: [
@@ -35,13 +30,8 @@ const MODULES = [
     ],
   },
   {
-    id: 2,
-    code: "M02",
-    title: "3D Model Generation",
-    tag: "AI Pipeline",
-    tagColor: "#EF6C6C",
-    duration: "~4 hrs",
-    difficulty: "Beginner",
+    id: 2, code: "M02", title: "3D Model Generation", tag: "AI Pipeline",
+    duration: "~4 hrs", difficulty: "Beginner",
     description: "Turn your 2D references into initial 3D meshes using AI generation tools. Learn to choose the right generator, evaluate results, regenerate weak outputs, and bring selected meshes into Blender for further work.",
     highlight: "The goal is to get a usable base model and separate generated parts that are ready for cleanup and sculpting.",
     tools: [
@@ -69,18 +59,11 @@ const MODULES = [
     ],
   },
   {
-    id: 3,
-    code: "M03",
-    title: "Sculpting",
-    tag: "Blender",
-    tagColor: "#FF8C42",
-    duration: "~6 hrs",
-    difficulty: "Intermediate",
+    id: 3, code: "M03", title: "Sculpting", tag: "Blender",
+    duration: "~6 hrs", difficulty: "Intermediate",
     description: "Clean up the generated geometry and reshape the character into a stronger final form. Correct major artifacts, improve silhouette and anatomy, align the model into a proper pose, and prepare separate parts for assembly.",
     highlight: "This is where the AI result starts becoming an intentional character instead of just a generated mesh.",
-    tools: [
-      { name: "Blender Sculpt Mode", url: "https://www.blender.org", desc: "Dyntopo, Remesh, Multiresolution" },
-    ],
+    tools: [{ name: "Blender Sculpt Mode", url: "https://www.blender.org", desc: "Dyntopo, Remesh, Multiresolution" }],
     videos: [
       { title: "Sculpting for Complete Beginners", channel: "Grant Abbitt", url: "https://www.youtube.com/@grabbitt" },
       { title: "Easy Character Sculpting in Blender", channel: "Grant Abbitt", url: "https://www.youtube.com/@grabbitt" },
@@ -98,13 +81,8 @@ const MODULES = [
     ],
   },
   {
-    id: 4,
-    code: "M04",
-    title: "Retopology & Optimization",
-    tag: "Blender",
-    tagColor: "#FF8C42",
-    duration: "~8 hrs",
-    difficulty: "Intermediate",
+    id: 4, code: "M04", title: "Retopology & Optimization", tag: "Blender",
+    duration: "~8 hrs", difficulty: "Intermediate",
     description: "Convert the sculpted high-poly result into a cleaner, lighter low-poly mesh suitable for games and animation. Learn AI-assisted retopology, optimize mesh density, align low and high versions, and manually fix important topology issues.",
     highlight: "Special attention is given to silhouette preservation, deformation areas, and production-friendly geometry.",
     tools: [
@@ -129,18 +107,11 @@ const MODULES = [
     ],
   },
   {
-    id: 5,
-    code: "M05",
-    title: "UV Unwrapping",
-    tag: "Blender",
-    tagColor: "#FF8C42",
-    duration: "~4 hrs",
-    difficulty: "Intermediate",
+    id: 5, code: "M05", title: "UV Unwrapping", tag: "Blender",
+    duration: "~4 hrs", difficulty: "Intermediate",
     description: "Prepare the low-poly model for texturing by creating clean UVs. Learn what UVs are, when automatic unwrapping works, how to detect mistakes, and how to manually fix seams, islands, and material organization inside Blender.",
     highlight: "This module makes the model technically ready for baking and texture painting.",
-    tools: [
-      { name: "Blender UV Editor", url: "https://www.blender.org", desc: "Built-in UV tools, Smart UV, manual seams" },
-    ],
+    tools: [{ name: "Blender UV Editor", url: "https://www.blender.org", desc: "Built-in UV tools, Smart UV, manual seams" }],
     videos: [
       { title: "Ultimate UV Unwrapping Guide", channel: "CG Cookie", url: "https://cgcookie.com" },
       { title: "UV Unwrapping for Beginners", channel: "Grant Abbitt", url: "https://www.youtube.com/@grabbitt" },
@@ -159,13 +130,8 @@ const MODULES = [
     ],
   },
   {
-    id: 6,
-    code: "M06",
-    title: "Texture Baking",
-    tag: "Baking",
-    tagColor: "#A78BFA",
-    duration: "~5 hrs",
-    difficulty: "Intermediate",
+    id: 6, code: "M06", title: "Texture Baking", tag: "Baking",
+    duration: "~5 hrs", difficulty: "Intermediate",
     description: "Transfer high-poly detail onto the optimized low-poly mesh. Learn the logic of baking, how normal maps and other texture maps are generated, and how to use both automated and manual baking workflows in Blender and Marmoset.",
     highlight: "Covers normal, AO, curvature, and ID map baking for production-ready results.",
     tools: [
@@ -180,7 +146,6 @@ const MODULES = [
     docs: [
       { title: "Marmoset — Toolbag Baking Tutorial", url: "https://docs.marmoset.co/toolbag/baking-tutorial/" },
       { title: "Polycount — Baking Troubleshooting", url: "https://polycount.com/discussion/107196/understanding-averaged-normals-and-ray-projection" },
-      { title: "Tarmunds — How to Get a Clean Bake", url: "https://tarmunds.com" },
     ],
     outcome: "A baked low-poly model with essential texture maps ready for texturing.",
     assignments: [
@@ -190,13 +155,8 @@ const MODULES = [
     ],
   },
   {
-    id: 7,
-    code: "M07",
-    title: "Painting + Texturing",
-    tag: "PBR",
-    tagColor: "#34C759",
-    duration: "~8 hrs",
-    difficulty: "Intermediate",
+    id: 7, code: "M07", title: "Painting + Texturing", tag: "PBR",
+    duration: "~8 hrs", difficulty: "Intermediate",
     description: "Build the final surface look of the character using AI-assisted and manual texturing workflows. Create and refine base color, adjust materials, paint corrections by hand, and build core PBR maps including roughness, metallic, and emission.",
     highlight: "This is where the model gets its final visual identity and starts looking portfolio-ready.",
     tools: [
@@ -212,8 +172,7 @@ const MODULES = [
       { title: "Quixel Mixer Full Tutorial", channel: "Gamefromscratch", url: "https://www.youtube.com/@gamefromscratch" },
     ],
     docs: [
-      { title: "How to Use PBR Textures in Blender", channel: "cgbookcase.com", url: "https://www.cgbookcase.com" },
-      { title: "BlenderNation — PBR Roughness Painting", url: "https://www.blendernation.com/2021/07/18/blender-pbr-texture-painting-roughness/" },
+      { title: "How to Use PBR Textures in Blender", url: "https://www.cgbookcase.com" },
       { title: "TextureCan — Free PBR Textures", url: "https://www.texturecan.com" },
     ],
     outcome: "A fully textured character with production-ready PBR materials.",
@@ -224,13 +183,8 @@ const MODULES = [
     ],
   },
   {
-    id: 8,
-    code: "M08",
-    title: "Rigging + Animation",
-    tag: "Animation",
-    tagColor: "#5E9FFF",
-    duration: "~6 hrs",
-    difficulty: "Intermediate",
+    id: 8, code: "M08", title: "Rigging + Animation", tag: "Animation",
+    duration: "~6 hrs", difficulty: "Intermediate",
     description: "Prepare the character for movement by building or importing a skeleton and fixing deformation weights. Compare auto-rig solutions, correct the most important weight-painting areas, and do a simple animation pass to test the character in motion.",
     highlight: "Includes a simple walk cycle or pose test to confirm the rig works for game and cinematic use.",
     tools: [
@@ -246,7 +200,6 @@ const MODULES = [
     docs: [
       { title: "CGDive — Complete Rigging Learning Path", url: "https://cgdive.com/cgdive-learn-rigging-in-blender-path/" },
       { title: "RebusFarm — Mixamo Blender Guide", url: "https://rebusfarm.net/blog/how-to-use-mixamo-with-blender-full-beginner-guide" },
-      { title: "3D Blendered — Best Rigging Resources", url: "https://www.3dblendered.com/learning-blender/best-rigging-resources-for-blender/" },
     ],
     outcome: "A rigged and animation-ready character with clean deformations.",
     assignments: [
@@ -256,13 +209,8 @@ const MODULES = [
     ],
   },
   {
-    id: 9,
-    code: "M09",
-    title: "Export to Game Engine",
-    tag: "Game-Ready",
-    tagColor: "#FF6EB4",
-    duration: "~3 hrs",
-    difficulty: "Beginner",
+    id: 9, code: "M09", title: "Export to Game Engine", tag: "Game-Ready",
+    duration: "~3 hrs", difficulty: "Beginner",
     description: "Finalize the character for real-time use and presentation. Learn how to export properly, prepare textures and maps for engines, and bring the character into Unity and Unreal Engine 5. The final result is a game-ready asset previewed in a real engine environment.",
     highlight: "The full pipeline culminates here — a character that exists in a real game engine, ready to play.",
     tools: [
@@ -278,7 +226,6 @@ const MODULES = [
     docs: [
       { title: "Blender to UE5 — Definitive Settings", url: "https://www.youtube.com/results?search_query=blender+export+unreal+engine+5+settings" },
       { title: "Unity Import Guide (GameDev Academy)", url: "https://gamedevacademy.org" },
-      { title: "Ready Player Me — Mixamo/UE Fix", url: "https://docs.readyplayer.me" },
     ],
     outcome: "A game-ready character successfully imported into Unity and Unreal Engine 5.",
     assignments: [
@@ -307,498 +254,557 @@ const LEARNING_PATHS = [
   { name: "FlippedNormals", url: "https://www.youtube.com/@FlippedNormals", level: "Intermediate", desc: "Game-art and VFX focused — retopo, baking, texturing" },
 ];
 
-// ─── Design tokens ────────────────────────────────────────────────────────────
-const G = {
-  bg: "#06070d",
-  glass1: "rgba(255,255,255,0.03)",
-  glass2: "rgba(255,255,255,0.055)",
-  glass3: "rgba(255,255,255,0.09)",
-  glassHover: "rgba(255,255,255,0.075)",
-  border: "rgba(255,255,255,0.09)",
-  borderBright: "rgba(255,255,255,0.16)",
-  borderAccent: "rgba(245,166,35,0.35)",
-  text1: "rgba(255,255,255,0.92)",
-  text2: "rgba(255,255,255,0.55)",
-  text3: "rgba(255,255,255,0.30)",
-  accent: "#F5A623",
-  accentDim: "rgba(245,166,35,0.18)",
-  accentBorder: "rgba(245,166,35,0.30)",
-  green: "#30D158",
-  greenDim: "rgba(48,209,88,0.14)",
-  greenBorder: "rgba(48,209,88,0.25)",
-  blue: "#5E9FFF",
-  blur: "blur(28px) saturate(180%)",
-  blurLight: "blur(16px) saturate(160%)",
-  radius: "16px",
-  radiusSm: "10px",
-  radiusXs: "7px",
-  shadow: "0 2px 32px rgba(0,0,0,0.45), 0 1px 0 rgba(255,255,255,0.04) inset",
-  shadowCard: "0 1px 24px rgba(0,0,0,0.35)",
-};
-
-// ─── Glass panel component ────────────────────────────────────────────────────
-function Glass({ children, style, hover = false, ...rest }) {
-  const [hovered, setHovered] = useState(false);
-  return (
-    <div
-      onMouseEnter={hover ? () => setHovered(true) : undefined}
-      onMouseLeave={hover ? () => setHovered(false) : undefined}
-      style={{
-        background: hovered ? G.glassHover : G.glass2,
-        backdropFilter: G.blur,
-        WebkitBackdropFilter: G.blur,
-        border: `1px solid ${hovered ? G.borderBright : G.border}`,
-        borderRadius: G.radius,
-        boxShadow: G.shadowCard,
-        transition: "background 0.2s ease, border-color 0.2s ease, transform 0.2s ease",
-        transform: hovered ? "translateY(-2px)" : "none",
-        ...style,
-      }}
-      {...rest}
-    >
-      {children}
-    </div>
-  );
+// ─── Theme tokens ─────────────────────────────────────────────────────────────
+function makeTheme(dark) {
+  return dark ? {
+    bg:           "#07080f",
+    bgAlt:        "rgba(255,255,255,0.022)",
+    glass:        "rgba(255,255,255,0.055)",
+    glassHover:   "rgba(255,255,255,0.08)",
+    border:       "rgba(255,255,255,0.09)",
+    borderHover:  "rgba(255,255,255,0.16)",
+    text1:        "rgba(255,255,255,0.92)",
+    text2:        "rgba(255,255,255,0.52)",
+    text3:        "rgba(255,255,255,0.28)",
+    accent:       "#F5A623",
+    accentBg:     "rgba(245,166,35,0.12)",
+    accentBorder: "rgba(245,166,35,0.28)",
+    green:        "#30D158",
+    greenBg:      "rgba(48,209,88,0.12)",
+    greenBorder:  "rgba(48,209,88,0.24)",
+    orb1: "rgba(245,166,35,0.06)",
+    orb2: "rgba(255,255,255,0.025)",
+    blur: "blur(28px) saturate(180%)",
+    shadow: "0 1px 24px rgba(0,0,0,0.4)",
+    isDark: true,
+  } : {
+    bg:           "#f2f2f7",
+    bgAlt:        "rgba(255,255,255,0.7)",
+    glass:        "rgba(255,255,255,0.72)",
+    glassHover:   "rgba(255,255,255,0.88)",
+    border:       "rgba(0,0,0,0.08)",
+    borderHover:  "rgba(0,0,0,0.15)",
+    text1:        "rgba(0,0,0,0.88)",
+    text2:        "rgba(0,0,0,0.52)",
+    text3:        "rgba(0,0,0,0.32)",
+    accent:       "#D4820A",
+    accentBg:     "rgba(212,130,10,0.10)",
+    accentBorder: "rgba(212,130,10,0.25)",
+    green:        "#1A9E3F",
+    greenBg:      "rgba(26,158,63,0.10)",
+    greenBorder:  "rgba(26,158,63,0.22)",
+    orb1: "rgba(245,166,35,0.08)",
+    orb2: "rgba(0,0,0,0.03)",
+    blur: "blur(28px) saturate(200%)",
+    shadow: "0 1px 20px rgba(0,0,0,0.10)",
+    isDark: false,
+  };
 }
 
-// ─── Progress ring ─────────────────────────────────────────────────────────────
-function ProgressRing({ percent, size = 44, stroke = 2.5, color }) {
+// ─── Sub-components ───────────────────────────────────────────────────────────
+function ProgressRing({ percent, size = 44, stroke = 2.5, t }) {
   const r = (size - stroke * 2) / 2;
   const circ = 2 * Math.PI * r;
   const offset = circ - (percent / 100) * circ;
-  const ringColor = color || (percent === 100 ? G.green : G.accent);
+  const color = percent === 100 ? t.green : t.accent;
   return (
     <svg width={size} height={size} style={{ transform: "rotate(-90deg)", flexShrink: 0 }}>
-      <circle cx={size / 2} cy={size / 2} r={r} fill="none" stroke="rgba(255,255,255,0.07)" strokeWidth={stroke} />
-      <circle
-        cx={size / 2} cy={size / 2} r={r} fill="none"
-        stroke={ringColor} strokeWidth={stroke}
-        strokeDasharray={circ} strokeDashoffset={offset}
-        strokeLinecap="round"
-        style={{ transition: "stroke-dashoffset 0.7s cubic-bezier(0.34,1.56,0.64,1), stroke 0.4s ease" }}
-      />
+      <circle cx={size/2} cy={size/2} r={r} fill="none" stroke={t.border} strokeWidth={stroke} />
+      <circle cx={size/2} cy={size/2} r={r} fill="none" stroke={color} strokeWidth={stroke}
+        strokeDasharray={circ} strokeDashoffset={offset} strokeLinecap="round"
+        style={{ transition: "stroke-dashoffset 0.7s cubic-bezier(0.34,1.56,0.64,1), stroke 0.3s" }} />
     </svg>
   );
 }
 
-// ─── Pill badge ───────────────────────────────────────────────────────────────
-function Pill({ children, color = G.accent, style }) {
+function Pill({ children, t, active }) {
   return (
     <span style={{
       display: "inline-flex", alignItems: "center",
-      padding: "3px 10px", borderRadius: 20,
-      fontSize: 11, fontWeight: 500, letterSpacing: 0.3,
-      background: `${color}1a`,
-      color: color,
-      border: `1px solid ${color}30`,
-      fontFamily: "inherit",
-      ...style,
+      padding: "3px 9px", borderRadius: 20,
+      fontSize: 10.5, fontWeight: 500, letterSpacing: 0.2,
+      background: active ? t.accentBg : t.glass,
+      color: active ? t.accent : t.text2,
+      border: `1px solid ${active ? t.accentBorder : t.border}`,
     }}>
       {children}
     </span>
   );
 }
 
-// ─── Nav label ────────────────────────────────────────────────────────────────
-function Label({ children, style }) {
+function Label({ children, t, accent, style }) {
   return (
     <span style={{
-      fontSize: 10, fontWeight: 600, letterSpacing: 1.2, textTransform: "uppercase",
-      color: G.text3, fontFamily: "inherit", ...style,
+      fontSize: 10, fontWeight: 600, letterSpacing: 1.1, textTransform: "uppercase",
+      color: accent ? t.accent : t.text3, ...style,
     }}>
       {children}
     </span>
   );
 }
 
-// ─── Background orbs ──────────────────────────────────────────────────────────
-function BackgroundOrbs() {
+function GlassCard({ children, t, onClick, style, as: Tag = "div" }) {
+  const [hov, setHov] = useState(false);
   return (
-    <div style={{ position: "fixed", inset: 0, pointerEvents: "none", zIndex: 0, overflow: "hidden" }}>
-      <div style={{
-        position: "absolute", top: "-20%", right: "5%",
-        width: 600, height: 600,
-        background: "radial-gradient(ellipse, rgba(245,166,35,0.055) 0%, transparent 65%)",
-        filter: "blur(1px)",
-      }} />
-      <div style={{
-        position: "absolute", bottom: "10%", left: "-10%",
-        width: 500, height: 500,
-        background: "radial-gradient(ellipse, rgba(94,159,255,0.04) 0%, transparent 65%)",
-      }} />
-      <div style={{
-        position: "absolute", top: "40%", right: "30%",
-        width: 300, height: 300,
-        background: "radial-gradient(ellipse, rgba(167,139,250,0.035) 0%, transparent 65%)",
-      }} />
-    </div>
+    <Tag
+      onClick={onClick}
+      onMouseEnter={() => setHov(true)}
+      onMouseLeave={() => setHov(false)}
+      style={{
+        background: hov ? t.glassHover : t.glass,
+        backdropFilter: t.blur, WebkitBackdropFilter: t.blur,
+        borderRadius: 14,
+        boxShadow: `${t.shadow}, inset 0 0 0 1px ${hov ? t.borderHover : t.border}`,
+        transform: hov && onClick ? "translateY(-2px)" : "none",
+        transition: "background 0.18s, box-shadow 0.18s, transform 0.18s",
+        cursor: onClick ? "pointer" : "default",
+        textDecoration: "none", color: "inherit",
+        ...style,
+      }}
+    >
+      {children}
+    </Tag>
   );
 }
 
-// ─── Main LMS component ───────────────────────────────────────────────────────
+function ResourceRow({ href, icon, title, sub, actionLabel, t }) {
+  const [hov, setHov] = useState(false);
+  return (
+    <a href={href} target="_blank" rel="noreferrer"
+      onMouseEnter={() => setHov(true)} onMouseLeave={() => setHov(false)}
+      style={{
+        display: "flex", alignItems: "center", gap: 14,
+        padding: "13px 16px",
+        background: hov ? t.glassHover : t.glass,
+        backdropFilter: t.blur, WebkitBackdropFilter: t.blur,
+        border: `1px solid ${hov ? t.borderHover : t.border}`,
+        borderRadius: 10, marginBottom: 8, textDecoration: "none",
+        transition: "background 0.15s, border-color 0.15s",
+      }}>
+      <div style={{
+        width: 34, height: 34, flexShrink: 0, borderRadius: 8,
+        background: t.accentBg, border: `1px solid ${t.accentBorder}`,
+        display: "flex", alignItems: "center", justifyContent: "center", fontSize: 15,
+      }}>{icon}</div>
+      <div style={{ flex: 1, minWidth: 0 }}>
+        <div style={{ fontSize: 13, fontWeight: 600, color: t.text1, whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>{title}</div>
+        {sub && <div style={{ fontSize: 11.5, color: t.text2, marginTop: 2 }}>{sub}</div>}
+      </div>
+      <span style={{ fontSize: 10, fontWeight: 600, color: t.accent, flexShrink: 0 }}>{actionLabel} ↗</span>
+    </a>
+  );
+}
+
+// ─── Main ─────────────────────────────────────────────────────────────────────
 export default function LMS() {
+  const [dark, setDark] = useState(true);
   const [activeSection, setActiveSection] = useState("dashboard");
   const [activeModule, setActiveModule] = useState(null);
   const [activeTab, setActiveTab] = useState("overview");
   const [progress, setProgress] = useState({});
   const [sidebarOpen, setSidebarOpen] = useState(true);
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [isMobile, setIsMobile] = useState(window.innerWidth < 768);
+
+  const t = makeTheme(dark);
+
+  useEffect(() => {
+    const onResize = () => setIsMobile(window.innerWidth < 768);
+    window.addEventListener("resize", onResize);
+    return () => window.removeEventListener("resize", onResize);
+  }, []);
 
   useEffect(() => {
     try {
       const saved = localStorage.getItem("forge3d_progress_v3");
       if (saved) setProgress(JSON.parse(saved));
+      const savedTheme = localStorage.getItem("forge3d_theme");
+      if (savedTheme) setDark(savedTheme === "dark");
     } catch {}
   }, []);
 
-  const saveProgress = useCallback((newProgress) => {
-    setProgress(newProgress);
-    try { localStorage.setItem("forge3d_progress_v3", JSON.stringify(newProgress)); } catch {}
-  }, []);
-
-  const getModuleProgress = (moduleId) => {
-    const p = progress[moduleId] || {};
-    const mod = MODULES.find(m => m.id === moduleId);
-    if (!mod) return 0;
-    const total = mod.assignments.length;
-    const done = mod.assignments.filter((_, i) => p[`a_${i}`]).length;
-    if (p.completed) return 100;
-    return total > 0 ? Math.round((done / total) * 85) : 0;
+  const toggleDark = () => {
+    const next = !dark;
+    setDark(next);
+    try { localStorage.setItem("forge3d_theme", next ? "dark" : "light"); } catch {}
   };
 
-  const totalProgress = Math.round(
-    MODULES.reduce((sum, m) => sum + getModuleProgress(m.id), 0) / MODULES.length
-  );
-  const completedModules = MODULES.filter(m => getModuleProgress(m.id) === 100).length;
+  const saveProgress = useCallback((p) => {
+    setProgress(p);
+    try { localStorage.setItem("forge3d_progress_v3", JSON.stringify(p)); } catch {}
+  }, []);
+
+  const getModuleProgress = (id) => {
+    const p = progress[id] || {};
+    const mod = MODULES.find(m => m.id === id);
+    if (!mod) return 0;
+    if (p.completed) return 100;
+    const done = mod.assignments.filter((_, i) => p[`a_${i}`]).length;
+    return mod.assignments.length > 0 ? Math.round((done / mod.assignments.length) * 85) : 0;
+  };
+
+  const totalProgress = Math.round(MODULES.reduce((s, m) => s + getModuleProgress(m.id), 0) / MODULES.length);
+  const completedCount = MODULES.filter(m => getModuleProgress(m.id) === 100).length;
 
   const openModule = (mod) => {
     setActiveModule(mod);
     setActiveSection("module");
     setActiveTab("overview");
+    setMobileMenuOpen(false);
   };
 
-  const SIDEBAR_W = sidebarOpen ? 264 : 64;
+  const navTo = (id) => {
+    setActiveSection(id);
+    setActiveModule(null);
+    setMobileMenuOpen(false);
+  };
 
+  const NAV_ITEMS = [
+    { id: "dashboard", label: "Dashboard", icon: "⊞" },
+    { id: "modules",   label: "All Modules", icon: "◈" },
+    { id: "community", label: "Community", icon: "◉" },
+    { id: "resources", label: "Learning Paths", icon: "◎" },
+  ];
+
+  const SIDEBAR_W = sidebarOpen ? 252 : 60;
+  const activeNavId = activeModule ? "module" : activeSection;
+
+  const isNavActive = (id) => {
+    if (id === "module") return !!activeModule;
+    return activeSection === id && !activeModule;
+  };
+
+  // ── Global styles ───────────────────────────────────────────────────────────
+  const globalCss = `
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { background: ${t.bg}; transition: background 0.3s; }
+    ::-webkit-scrollbar { width: 3px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb { background: ${t.border}; border-radius: 2px; }
+    a { text-decoration: none; color: inherit; }
+    button { cursor: pointer; border: none; background: none; color: inherit; font-family: inherit; }
+    @keyframes fadeUp { from { opacity:0; transform:translateY(10px); } to { opacity:1; transform:none; } }
+    .page { animation: fadeUp 0.35s cubic-bezier(0.16,1,0.3,1) both; }
+  `;
+
+  // ── Sidebar nav button ──────────────────────────────────────────────────────
+  const NavBtn = ({ id, label, icon, onClick }) => {
+    const active = isNavActive(id);
+    return (
+      <button onClick={onClick || (() => navTo(id))} style={{
+        width: "100%", display: "flex", alignItems: "center",
+        gap: sidebarOpen ? 10 : 0, justifyContent: sidebarOpen ? "flex-start" : "center",
+        padding: sidebarOpen ? "8px 12px" : "8px",
+        borderRadius: 9, border: `1px solid ${active ? t.accentBorder : "transparent"}`,
+        marginBottom: 2, textAlign: "left",
+        background: active ? t.accentBg : "transparent",
+        transition: "background 0.15s, border-color 0.15s",
+      }}>
+        <span style={{ fontSize: 15, minWidth: 20, textAlign: "center", color: active ? t.accent : t.text2 }}>{icon}</span>
+        {sidebarOpen && (
+          <span style={{ fontSize: 13, fontWeight: 500, color: active ? t.accent : t.text2, whiteSpace: "nowrap" }}>
+            {label}
+          </span>
+        )}
+      </button>
+    );
+  };
+
+  // ── Bottom mobile nav ───────────────────────────────────────────────────────
+  const MobileNav = () => (
+    <nav style={{
+      position: "fixed", bottom: 0, left: 0, right: 0, zIndex: 100,
+      background: t.glass, backdropFilter: t.blur, WebkitBackdropFilter: t.blur,
+      borderTop: `1px solid ${t.border}`,
+      display: "flex", alignItems: "stretch",
+      paddingBottom: "env(safe-area-inset-bottom)",
+    }}>
+      {NAV_ITEMS.map(item => {
+        const active = isNavActive(item.id);
+        return (
+          <button key={item.id} onClick={() => navTo(item.id)} style={{
+            flex: 1, display: "flex", flexDirection: "column", alignItems: "center",
+            gap: 3, padding: "10px 4px 8px",
+            color: active ? t.accent : t.text3,
+            transition: "color 0.15s",
+          }}>
+            <span style={{ fontSize: 18 }}>{item.icon}</span>
+            <span style={{ fontSize: 9, fontWeight: 600, letterSpacing: 0.5 }}>{item.label.split(" ")[0]}</span>
+          </button>
+        );
+      })}
+      <button onClick={toggleDark} style={{
+        flex: 1, display: "flex", flexDirection: "column", alignItems: "center",
+        gap: 3, padding: "10px 4px 8px", color: t.text3,
+      }}>
+        <span style={{ fontSize: 18 }}>{dark ? "☀️" : "🌙"}</span>
+        <span style={{ fontSize: 9, fontWeight: 600, letterSpacing: 0.5 }}>{dark ? "Light" : "Dark"}</span>
+      </button>
+    </nav>
+  );
+
+  // ── Module list item (shared between dashboard grid + all modules list) ─────
+  const ModuleCard = ({ mod, layout = "grid" }) => {
+    const pct = getModuleProgress(mod.id);
+    if (layout === "list") {
+      return (
+        <GlassCard t={t} onClick={() => openModule(mod)} style={{ padding: "16px 20px", marginBottom: 10, display: "flex", alignItems: "center", gap: 18 }}>
+          <div style={{ fontSize: 24, fontWeight: 800, color: t.border, minWidth: 36, letterSpacing: -1 }}>{String(mod.id).padStart(2,"0")}</div>
+          <div style={{ position: "relative", flexShrink: 0 }}>
+            <ProgressRing percent={pct} size={38} stroke={2.5} t={t} />
+            <span style={{ position: "absolute", inset:0, display:"flex", alignItems:"center", justifyContent:"center", fontSize:8, fontWeight:700, color: pct===100 ? t.green : t.text3 }}>{pct}%</span>
+          </div>
+          <div style={{ flex: 1, minWidth: 0 }}>
+            <div style={{ display:"flex", alignItems:"center", gap:8, marginBottom:4, flexWrap:"wrap" }}>
+              <span style={{ fontSize: 14, fontWeight: 700, color: t.text1 }}>{mod.title}</span>
+              <Pill t={t}>{mod.tag}</Pill>
+            </div>
+            <div style={{ fontSize: 12, color: t.text2, overflow:"hidden", textOverflow:"ellipsis", whiteSpace:"nowrap" }}>{mod.outcome}</div>
+          </div>
+          <div style={{ textAlign: "right", flexShrink: 0 }}>
+            <div style={{ fontSize: 13, fontWeight: 700, color: pct===100 ? t.green : t.accent }}>
+              <Calligraph variant="number">{String(pct)}</Calligraph>%
+            </div>
+            <div style={{ fontSize: 10, color: t.text3, marginTop: 2 }}>{mod.duration}</div>
+          </div>
+        </GlassCard>
+      );
+    }
+    return (
+      <GlassCard t={t} onClick={() => openModule(mod)} style={{ padding: 22, position: "relative", overflow: "hidden" }}>
+        {pct === 100 && (
+          <div style={{
+            position: "absolute", top: 14, right: 14,
+            fontSize: 10, fontWeight: 600, color: t.green,
+            background: t.greenBg, border: `1px solid ${t.greenBorder}`,
+            padding: "2px 8px", borderRadius: 20,
+          }}>Complete</div>
+        )}
+        <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", marginBottom: 14 }}>
+          <div>
+            <Label t={t} style={{ display: "block", marginBottom: 5 }}>{mod.code}</Label>
+            <div style={{ fontSize: 16, fontWeight: 700, color: t.text1, lineHeight: 1.2 }}>{mod.title}</div>
+          </div>
+          <div style={{ position: "relative" }}>
+            <ProgressRing percent={pct} size={44} stroke={2.5} t={t} />
+            <span style={{ position:"absolute", inset:0, display:"flex", alignItems:"center", justifyContent:"center", fontSize:9, fontWeight:700, color: pct===100 ? t.green : t.text3 }}>{pct}%</span>
+          </div>
+        </div>
+        <p style={{ fontSize: 12.5, color: t.text2, lineHeight: 1.55, marginBottom: 16, minHeight: 48 }}>
+          {mod.description.slice(0, 95)}…
+        </p>
+        <div style={{ display: "flex", gap: 6, flexWrap: "wrap" }}>
+          <Pill t={t}>{mod.tag}</Pill>
+          <Pill t={t}>{mod.duration}</Pill>
+          <Pill t={t}>{mod.difficulty}</Pill>
+        </div>
+      </GlassCard>
+    );
+  };
+
+  // ─────────────────────────────────────────────────────────────────────────────
   return (
     <div style={{
       display: "flex", height: "100vh",
-      background: G.bg,
+      background: t.bg,
       fontFamily: "-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', system-ui, sans-serif",
-      color: G.text1,
+      color: t.text1,
       overflow: "hidden",
       position: "relative",
+      transition: "background 0.3s",
     }}>
-      <style>{`
-        * { box-sizing: border-box; margin: 0; padding: 0; }
-        ::-webkit-scrollbar { width: 3px; }
-        ::-webkit-scrollbar-track { background: transparent; }
-        ::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.12); border-radius: 2px; }
-        a { text-decoration: none; }
-        button { cursor: pointer; border: none; background: none; color: inherit; font-family: inherit; }
-        .glass-hover { transition: background 0.18s ease, border-color 0.18s ease, transform 0.18s ease; }
-        .glass-hover:hover { background: rgba(255,255,255,0.075) !important; border-color: rgba(255,255,255,0.16) !important; transform: translateY(-1px); }
-        .nav-active { background: rgba(245,166,35,0.10) !important; border-color: rgba(245,166,35,0.25) !important; }
-        .tab-active { background: rgba(245,166,35,0.12) !important; color: #F5A623 !important; }
-        .resource-row:hover { background: rgba(255,255,255,0.06) !important; }
-        @keyframes fadeUp { from { opacity:0; transform:translateY(12px); } to { opacity:1; transform:translateY(0); } }
-        .fade-up { animation: fadeUp 0.4s cubic-bezier(0.16,1,0.3,1) both; }
-      `}</style>
+      <style>{globalCss}</style>
 
-      <BackgroundOrbs />
+      {/* Background orbs */}
+      <div style={{ position:"fixed", inset:0, pointerEvents:"none", zIndex:0, overflow:"hidden" }}>
+        <div style={{ position:"absolute", top:"-15%", right:"5%", width:500, height:500, background:`radial-gradient(ellipse, ${t.orb1} 0%, transparent 65%)` }} />
+        <div style={{ position:"absolute", bottom:"5%", left:"-10%", width:400, height:400, background:`radial-gradient(ellipse, ${t.orb2} 0%, transparent 65%)` }} />
+      </div>
 
-      {/* ── Sidebar ──────────────────────────────────────────────────────────── */}
-      <aside style={{
-        width: SIDEBAR_W, minWidth: SIDEBAR_W,
-        background: "rgba(255,255,255,0.025)",
-        backdropFilter: G.blur,
-        WebkitBackdropFilter: G.blur,
-        borderRight: `1px solid ${G.border}`,
-        display: "flex", flexDirection: "column",
-        zIndex: 10,
-        transition: "width 0.3s cubic-bezier(0.16,1,0.3,1), min-width 0.3s cubic-bezier(0.16,1,0.3,1)",
-        overflow: "hidden",
-        position: "relative",
-      }}>
-        {/* Logo */}
-        <div style={{
-          padding: sidebarOpen ? "22px 20px 18px" : "22px 16px 18px",
-          borderBottom: `1px solid ${G.border}`,
-          display: "flex", alignItems: "center",
-          gap: sidebarOpen ? 12 : 0,
-          justifyContent: sidebarOpen ? "flex-start" : "center",
+      {/* ── Desktop Sidebar ──────────────────────────────────────────────────── */}
+      {!isMobile && (
+        <aside style={{
+          width: SIDEBAR_W, minWidth: SIDEBAR_W,
+          background: t.bgAlt, backdropFilter: t.blur, WebkitBackdropFilter: t.blur,
+          borderRight: `1px solid ${t.border}`,
+          display: "flex", flexDirection: "column",
+          zIndex: 10, overflow: "hidden",
+          transition: "width 0.3s cubic-bezier(0.16,1,0.3,1), min-width 0.3s cubic-bezier(0.16,1,0.3,1)",
         }}>
+          {/* Logo + theme toggle */}
           <div style={{
-            width: 34, height: 34, minWidth: 34,
-            background: "linear-gradient(135deg, rgba(245,166,35,0.9), rgba(255,80,80,0.75))",
-            backdropFilter: "blur(8px)",
-            borderRadius: 10,
-            display: "flex", alignItems: "center", justifyContent: "center",
-            fontSize: 17,
-            boxShadow: "0 4px 16px rgba(245,166,35,0.25)",
-            border: "1px solid rgba(245,166,35,0.3)",
-          }}>⚡</div>
-          {sidebarOpen && (
-            <div>
-              <div style={{ fontSize: 13, fontWeight: 700, letterSpacing: 1.5, color: G.text1, lineHeight: 1 }}>
-                FORGE 3D
-              </div>
-              <div style={{ fontSize: 9.5, fontWeight: 500, letterSpacing: 1.2, color: G.text3, marginTop: 2 }}>
-                AI CHARACTER PIPELINE
-              </div>
-            </div>
-          )}
-        </div>
-
-        {/* Toggle */}
-        <button
-          onClick={() => setSidebarOpen(v => !v)}
-          style={{
-            padding: "10px", display: "flex", alignItems: "center",
-            justifyContent: "center",
-            color: G.text3, fontSize: 12,
-            borderBottom: `1px solid ${G.border}`,
-          }}
-        >
-          {sidebarOpen ? "←" : "→"}
-        </button>
-
-        {/* Nav */}
-        <nav style={{ flex: 1, padding: "10px 8px", overflowY: "auto" }}>
-          {[
-            { id: "dashboard", label: "Dashboard", icon: "⊞" },
-            { id: "modules", label: "All Modules", icon: "◈" },
-            { id: "community", label: "Community", icon: "◉" },
-            { id: "resources", label: "Learning Paths", icon: "◎" },
-          ].map(item => (
-            <button
-              key={item.id}
-              className={`glass-hover ${activeSection === item.id && !activeModule ? "nav-active" : ""}`}
-              onClick={() => { setActiveSection(item.id); setActiveModule(null); }}
-              style={{
-                width: "100%", display: "flex", alignItems: "center",
-                gap: sidebarOpen ? 10 : 0, justifyContent: sidebarOpen ? "flex-start" : "center",
-                padding: sidebarOpen ? "9px 12px" : "9px",
-                borderRadius: G.radiusSm,
-                border: "1px solid transparent",
-                marginBottom: 2, textAlign: "left",
-                background: activeSection === item.id && !activeModule ? "rgba(245,166,35,0.10)" : "transparent",
-              }}
-            >
-              <span style={{ fontSize: 15, minWidth: 20, textAlign: "center", color: G.text2 }}>{item.icon}</span>
+            padding: sidebarOpen ? "20px 16px 16px" : "20px 12px 16px",
+            borderBottom: `1px solid ${t.border}`,
+            display: "flex", alignItems: "center",
+            justifyContent: sidebarOpen ? "space-between" : "center",
+            gap: 8,
+          }}>
+            <div style={{ display: "flex", alignItems: "center", gap: sidebarOpen ? 10 : 0 }}>
+              <div style={{
+                width: 32, height: 32, minWidth: 32, borderRadius: 9, flexShrink: 0,
+                background: `linear-gradient(135deg, ${t.accent}, rgba(255,100,60,0.8))`,
+                display: "flex", alignItems: "center", justifyContent: "center",
+                fontSize: 16,
+                boxShadow: `0 3px 14px ${t.accentBg}`,
+              }}>⚡</div>
               {sidebarOpen && (
-                <span style={{ fontSize: 13, fontWeight: 500, color: activeSection === item.id && !activeModule ? G.accent : G.text2, whiteSpace: "nowrap" }}>
-                  {item.label}
-                </span>
+                <div>
+                  <div style={{ fontSize: 13, fontWeight: 700, letterSpacing: 1.4, color: t.text1, lineHeight: 1 }}>FORGE 3D</div>
+                  <div style={{ fontSize: 9, fontWeight: 500, letterSpacing: 1, color: t.text3, marginTop: 2 }}>AI CHARACTER PIPELINE</div>
+                </div>
               )}
-            </button>
-          ))}
-
-          {sidebarOpen && (
-            <div style={{ margin: "18px 0 8px 12px" }}>
-              <Label>Modules</Label>
             </div>
-          )}
+            {sidebarOpen && (
+              <button onClick={toggleDark} title="Toggle theme" style={{
+                width: 30, height: 30, borderRadius: 8, display: "flex", alignItems: "center", justifyContent: "center",
+                background: t.glass, border: `1px solid ${t.border}`, fontSize: 14, flexShrink: 0,
+                transition: "background 0.15s",
+              }}>
+                {dark ? "☀️" : "🌙"}
+              </button>
+            )}
+          </div>
 
-          {MODULES.map(mod => {
-            const pct = getModuleProgress(mod.id);
-            const isActive = activeModule?.id === mod.id;
-            return (
-              <button
-                key={mod.id}
-                className={`glass-hover ${isActive ? "nav-active" : ""}`}
-                onClick={() => openModule(mod)}
-                style={{
-                  width: "100%", display: "flex", alignItems: "center",
+          {/* Collapse toggle */}
+          <button onClick={() => setSidebarOpen(v => !v)} style={{
+            padding: "8px", display:"flex", alignItems:"center", justifyContent:"center",
+            color: t.text3, fontSize: 12, borderBottom: `1px solid ${t.border}`,
+            transition: "color 0.15s",
+          }}>
+            {sidebarOpen ? "←" : "→"}
+          </button>
+
+          {/* Nav */}
+          <nav style={{ flex:1, padding:"10px 8px", overflowY:"auto" }}>
+            {NAV_ITEMS.map(item => <NavBtn key={item.id} {...item} />)}
+
+            {sidebarOpen && (
+              <div style={{ margin: "16px 0 8px 12px" }}>
+                <Label t={t}>Modules</Label>
+              </div>
+            )}
+
+            {MODULES.map(mod => {
+              const pct = getModuleProgress(mod.id);
+              const active = activeModule?.id === mod.id;
+              return (
+                <button key={mod.id} onClick={() => openModule(mod)} style={{
+                  width:"100%", display:"flex", alignItems:"center",
                   gap: sidebarOpen ? 10 : 0,
                   justifyContent: sidebarOpen ? "flex-start" : "center",
-                  padding: sidebarOpen ? "7px 12px" : "7px",
-                  borderRadius: G.radiusSm,
-                  border: "1px solid transparent",
+                  padding: sidebarOpen ? "6px 12px" : "6px",
+                  borderRadius: 9, border: `1px solid ${active ? t.accentBorder : "transparent"}`,
                   marginBottom: 1,
-                  background: isActive ? "rgba(245,166,35,0.10)" : "transparent",
-                }}
-              >
-                <div style={{ position: "relative", minWidth: 28, width: 28, height: 28, flexShrink: 0 }}>
-                  <ProgressRing percent={pct} size={28} stroke={2} />
-                  <span style={{
-                    position: "absolute", inset: 0,
-                    display: "flex", alignItems: "center", justifyContent: "center",
-                    fontSize: 7, fontWeight: 700,
-                    color: pct === 100 ? G.green : G.text3,
-                  }}>{String(mod.id).padStart(2, "0")}</span>
-                </div>
-                {sidebarOpen && (
-                  <span style={{
-                    fontSize: 12, fontWeight: 500,
-                    color: pct === 100 ? G.green : isActive ? G.accent : G.text2,
-                    whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis", maxWidth: 150,
-                  }}>
-                    {mod.title}
-                  </span>
-                )}
-              </button>
-            );
-          })}
-        </nav>
+                  background: active ? t.accentBg : "transparent",
+                  transition: "background 0.15s, border-color 0.15s",
+                }}>
+                  <div style={{ position:"relative", width:26, height:26, minWidth:26 }}>
+                    <ProgressRing percent={pct} size={26} stroke={2} t={t} />
+                    <span style={{ position:"absolute", inset:0, display:"flex", alignItems:"center", justifyContent:"center", fontSize:7, fontWeight:700, color: pct===100 ? t.green : t.text3 }}>
+                      {String(mod.id).padStart(2,"0")}
+                    </span>
+                  </div>
+                  {sidebarOpen && (
+                    <span style={{ fontSize:12, fontWeight:500, color: pct===100 ? t.green : active ? t.accent : t.text2, whiteSpace:"nowrap", overflow:"hidden", textOverflow:"ellipsis", maxWidth:148 }}>
+                      {mod.title}
+                    </span>
+                  )}
+                </button>
+              );
+            })}
+          </nav>
 
-        {/* Progress footer */}
-        {sidebarOpen && (
-          <div style={{ padding: "16px 20px", borderTop: `1px solid ${G.border}` }}>
-            <div style={{ display: "flex", justifyContent: "space-between", marginBottom: 8 }}>
-              <Label>Overall Progress</Label>
-              <span style={{ fontSize: 11, fontWeight: 600, color: G.accent }}>
-                <Calligraph variant="number">{String(totalProgress)}</Calligraph>%
-              </span>
+          {/* Progress footer */}
+          {sidebarOpen && (
+            <div style={{ padding:"14px 18px", borderTop:`1px solid ${t.border}` }}>
+              <div style={{ display:"flex", justifyContent:"space-between", marginBottom:6 }}>
+                <Label t={t}>Overall Progress</Label>
+                <span style={{ fontSize:11, fontWeight:700, color:t.accent }}>
+                  <Calligraph variant="number">{String(totalProgress)}</Calligraph>%
+                </span>
+              </div>
+              <div style={{ height:3, background:t.border, borderRadius:2 }}>
+                <div style={{ height:"100%", width:`${totalProgress}%`, background:`linear-gradient(90deg, ${t.accent}, rgba(255,100,60,0.8))`, borderRadius:2, transition:"width 0.6s ease" }} />
+              </div>
             </div>
-            <div style={{ height: 3, background: "rgba(255,255,255,0.07)", borderRadius: 2 }}>
-              <div style={{
-                height: "100%", width: `${totalProgress}%`,
-                background: `linear-gradient(90deg, ${G.accent}, rgba(255,80,80,0.8))`,
-                borderRadius: 2, transition: "width 0.6s ease",
-              }} />
+          )}
+        </aside>
+      )}
+
+      {/* ── Main content ─────────────────────────────────────────────────────── */}
+      <main style={{
+        flex:1, overflowY:"auto", position:"relative", zIndex:1,
+        paddingBottom: isMobile ? 72 : 0,
+      }}>
+        {/* Mobile header */}
+        {isMobile && (
+          <div style={{
+            position:"sticky", top:0, zIndex:20,
+            background: t.glass, backdropFilter: t.blur, WebkitBackdropFilter: t.blur,
+            borderBottom: `1px solid ${t.border}`,
+            display:"flex", alignItems:"center", justifyContent:"space-between",
+            padding:"12px 18px",
+          }}>
+            <div style={{ display:"flex", alignItems:"center", gap:10 }}>
+              <div style={{ width:28, height:28, borderRadius:8, background:`linear-gradient(135deg, ${t.accent}, rgba(255,100,60,0.8))`, display:"flex", alignItems:"center", justifyContent:"center", fontSize:14 }}>⚡</div>
+              <span style={{ fontSize:13, fontWeight:700, letterSpacing:1.2, color:t.text1 }}>FORGE 3D</span>
             </div>
+            {activeModule && (
+              <button onClick={() => { setActiveModule(null); setActiveSection("dashboard"); }} style={{ fontSize:12, color:t.accent, fontWeight:600 }}>← Back</button>
+            )}
           </div>
         )}
-      </aside>
 
-      {/* ── Main ─────────────────────────────────────────────────────────────── */}
-      <main style={{ flex: 1, overflowY: "auto", position: "relative", zIndex: 1 }}>
-
-        {/* DASHBOARD ─────────────────────────────────────────────────────────── */}
+        {/* DASHBOARD */}
         {activeSection === "dashboard" && !activeModule && (
-          <div className="fade-up" style={{ padding: "44px 52px" }}>
-            {/* Hero */}
-            <div style={{ marginBottom: 44 }}>
-              <Label style={{ color: G.accent, marginBottom: 10, display: "block" }}>Welcome Back</Label>
-              <h1 style={{
-                fontSize: 52, fontWeight: 800, letterSpacing: -1.5,
-                color: G.text1, lineHeight: 1.05, marginBottom: 14,
-              }}>
-                <Calligraph as="span">Forge 3D Academy</Calligraph>
-              </h1>
-              <p style={{ fontSize: 15, color: G.text2, maxWidth: 520, lineHeight: 1.65 }}>
-                The complete AI-assisted character pipeline — from concept to game engine.
-                9 modules, 100% free resources, real production skills.
-              </p>
-            </div>
+          <div className="page" style={{ padding: isMobile ? "24px 18px" : "44px 48px" }}>
+            <Label t={t} accent style={{ display:"block", marginBottom:10 }}>Welcome Back</Label>
+            <h1 style={{ fontSize: isMobile ? 36 : 50, fontWeight:800, letterSpacing:-1.5, color:t.text1, lineHeight:1.05, marginBottom:12 }}>
+              <Calligraph>Forge 3D Academy</Calligraph>
+            </h1>
+            <p style={{ fontSize:14, color:t.text2, maxWidth:500, lineHeight:1.65, marginBottom: isMobile ? 28 : 40 }}>
+              The complete AI-assisted character pipeline — from concept to game engine. 9 modules, 100% free resources.
+            </p>
 
             {/* Stats */}
-            <div style={{ display: "grid", gridTemplateColumns: "repeat(4,1fr)", gap: 14, marginBottom: 52 }}>
+            <div style={{ display:"grid", gridTemplateColumns: isMobile ? "repeat(2,1fr)" : "repeat(4,1fr)", gap:12, marginBottom: isMobile ? 32 : 48 }}>
               {[
-                { label: "Modules", value: "9", sub: "total", color: G.accent },
-                { label: "Completed", value: String(completedModules), sub: "modules", color: G.green },
-                { label: "Progress", value: `${totalProgress}`, suffix: "%", sub: "overall", color: G.blue },
-                { label: "Free", value: "100", suffix: "%", sub: "all resources", color: "#FF6EB4" },
-              ].map(stat => (
-                <Glass key={stat.label} style={{ padding: "22px 24px" }}>
-                  <Label style={{ display: "block", marginBottom: 10 }}>{stat.label}</Label>
-                  <div style={{ fontSize: 42, fontWeight: 800, color: stat.color, lineHeight: 1, letterSpacing: -1 }}>
-                    <Calligraph variant="number">{stat.value}</Calligraph>
-                    {stat.suffix && <span style={{ fontSize: 28 }}>{stat.suffix}</span>}
+                { label:"Modules",   value:"9",                  sub:"total" },
+                { label:"Completed", value:String(completedCount), sub:"modules", green: true },
+                { label:"Progress",  value:`${totalProgress}`,   suffix:"%", sub:"overall" },
+                { label:"Free",      value:"100",                suffix:"%", sub:"all resources" },
+              ].map(s => (
+                <GlassCard key={s.label} t={t} style={{ padding:"20px 20px" }}>
+                  <Label t={t} style={{ display:"block", marginBottom:8 }}>{s.label}</Label>
+                  <div style={{ fontSize:38, fontWeight:800, letterSpacing:-1, lineHeight:1, color: s.green ? t.green : t.accent }}>
+                    <Calligraph variant="number">{s.value}</Calligraph>
+                    {s.suffix && <span style={{ fontSize:26 }}>{s.suffix}</span>}
                   </div>
-                  <div style={{ fontSize: 12, color: G.text3, marginTop: 6 }}>{stat.sub}</div>
-                </Glass>
+                  <div style={{ fontSize:11.5, color:t.text3, marginTop:5 }}>{s.sub}</div>
+                </GlassCard>
               ))}
             </div>
 
-            {/* Module grid */}
-            <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 20 }}>
-              <h2 style={{ fontSize: 20, fontWeight: 700, letterSpacing: -0.5, color: G.text1 }}>Course Modules</h2>
-              <Label>click to open</Label>
+            <div style={{ display:"flex", justifyContent:"space-between", alignItems:"center", marginBottom:16 }}>
+              <h2 style={{ fontSize:18, fontWeight:700, letterSpacing:-0.4, color:t.text1 }}>Course Modules</h2>
+              <Label t={t}>tap to open</Label>
             </div>
-            <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill,minmax(290px,1fr))", gap: 14 }}>
-              {MODULES.map(mod => {
-                const pct = getModuleProgress(mod.id);
-                return (
-                  <Glass
-                    key={mod.id} hover
-                    onClick={() => openModule(mod)}
-                    style={{ padding: 24, cursor: "pointer", position: "relative", overflow: "hidden" }}
-                  >
-                    {pct === 100 && (
-                      <Pill color={G.green} style={{ position: "absolute", top: 16, right: 16, fontSize: 10 }}>
-                        Complete
-                      </Pill>
-                    )}
-                    <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", marginBottom: 16 }}>
-                      <div>
-                        <Label style={{ display: "block", marginBottom: 6, color: G.text3 }}>{mod.code}</Label>
-                        <div style={{ fontSize: 17, fontWeight: 700, color: G.text1, letterSpacing: -0.3, lineHeight: 1.2 }}>
-                          {mod.title}
-                        </div>
-                      </div>
-                      <div style={{ position: "relative" }}>
-                        <ProgressRing percent={pct} size={46} stroke={2.5} />
-                        <span style={{
-                          position: "absolute", inset: 0, display: "flex", alignItems: "center", justifyContent: "center",
-                          fontSize: 9, fontWeight: 700, color: pct === 100 ? G.green : G.text3,
-                        }}>
-                          {pct}%
-                        </span>
-                      </div>
-                    </div>
-                    <p style={{ fontSize: 12.5, color: G.text2, lineHeight: 1.55, marginBottom: 18, minHeight: 52 }}>
-                      {mod.description.slice(0, 100)}…
-                    </p>
-                    <div style={{ display: "flex", gap: 6, flexWrap: "wrap" }}>
-                      <Pill color={mod.tagColor}>{mod.tag}</Pill>
-                      <Pill color={G.text3} style={{ background: G.glass1, borderColor: G.border, color: G.text3 }}>{mod.duration}</Pill>
-                      <Pill color={G.text3} style={{ background: G.glass1, borderColor: G.border, color: G.text3 }}>{mod.difficulty}</Pill>
-                    </div>
-                  </Glass>
-                );
-              })}
+            <div style={{ display:"grid", gridTemplateColumns: isMobile ? "1fr" : "repeat(auto-fill,minmax(280px,1fr))", gap:12 }}>
+              {MODULES.map(mod => <ModuleCard key={mod.id} mod={mod} />)}
             </div>
           </div>
         )}
 
-        {/* ALL MODULES ──────────────────────────────────────────────────────── */}
+        {/* ALL MODULES */}
         {activeSection === "modules" && !activeModule && (
-          <div className="fade-up" style={{ padding: "44px 52px" }}>
-            <Label style={{ color: G.accent, display: "block", marginBottom: 10 }}>Curriculum</Label>
-            <h1 style={{ fontSize: 40, fontWeight: 800, letterSpacing: -1, color: G.text1, marginBottom: 36 }}>
-              All Modules
-            </h1>
-            {MODULES.map((mod, i) => {
-              const pct = getModuleProgress(mod.id);
-              return (
-                <Glass
-                  key={mod.id} hover
-                  onClick={() => openModule(mod)}
-                  style={{
-                    padding: "18px 24px", marginBottom: 10, cursor: "pointer",
-                    display: "flex", alignItems: "center", gap: 20,
-                  }}
-                >
-                  <div style={{ fontSize: 28, fontWeight: 800, color: G.glass3, minWidth: 44, letterSpacing: -1 }}>
-                    {String(i + 1).padStart(2, "0")}
-                  </div>
-                  <div style={{ position: "relative" }}>
-                    <ProgressRing percent={pct} size={40} stroke={2.5} />
-                    <span style={{
-                      position: "absolute", inset: 0, display: "flex", alignItems: "center", justifyContent: "center",
-                      fontSize: 8, fontWeight: 700, color: pct === 100 ? G.green : G.text3,
-                    }}>{pct}%</span>
-                  </div>
-                  <div style={{ flex: 1 }}>
-                    <div style={{ display: "flex", alignItems: "center", gap: 10, marginBottom: 5 }}>
-                      <span style={{ fontSize: 15, fontWeight: 700, color: G.text1 }}>{mod.title}</span>
-                      <Pill color={mod.tagColor}>{mod.tag}</Pill>
-                    </div>
-                    <div style={{ fontSize: 12, color: G.text2 }}>{mod.outcome}</div>
-                  </div>
-                  <div style={{ textAlign: "right", flexShrink: 0 }}>
-                    <div style={{ fontSize: 13, fontWeight: 700, color: pct === 100 ? G.green : G.accent }}>
-                      <Calligraph variant="number">{String(pct)}</Calligraph>%
-                    </div>
-                    <div style={{ fontSize: 11, color: G.text3, marginTop: 3 }}>{mod.duration}</div>
-                  </div>
-                </Glass>
-              );
-            })}
+          <div className="page" style={{ padding: isMobile ? "24px 18px" : "44px 48px" }}>
+            <Label t={t} accent style={{ display:"block", marginBottom:10 }}>Curriculum</Label>
+            <h1 style={{ fontSize: isMobile ? 32 : 40, fontWeight:800, letterSpacing:-1, color:t.text1, marginBottom:32 }}>All Modules</h1>
+            {MODULES.map(mod => <ModuleCard key={mod.id} mod={mod} layout="list" />)}
           </div>
         )}
 
-        {/* MODULE DETAIL ────────────────────────────────────────────────────── */}
+        {/* MODULE DETAIL */}
         {activeSection === "module" && activeModule && (() => {
           const mod = activeModule;
           const p = progress[mod.id] || {};
@@ -807,123 +813,107 @@ export default function LMS() {
           const toggleAssignment = (idx) => {
             const curr = progress[mod.id] || {};
             const updated = { ...curr, [`a_${idx}`]: !curr[`a_${idx}`] };
-            const allDone = mod.assignments.every((_, i) => updated[`a_${i}`]);
+            const allDone = mod.assignments.every((_,i) => updated[`a_${i}`]);
             if (allDone) updated.completed = true; else delete updated.completed;
             saveProgress({ ...progress, [mod.id]: updated });
           };
 
           const markComplete = () => {
             const updated = { ...(progress[mod.id] || {}), completed: true };
-            mod.assignments.forEach((_, i) => { updated[`a_${i}`] = true; });
+            mod.assignments.forEach((_,i) => { updated[`a_${i}`] = true; });
             saveProgress({ ...progress, [mod.id]: updated });
           };
 
           return (
-            <div className="fade-up">
+            <div className="page">
               {/* Module header */}
               <div style={{
-                background: "rgba(255,255,255,0.018)",
-                backdropFilter: G.blurLight,
-                WebkitBackdropFilter: G.blurLight,
-                borderBottom: `1px solid ${G.border}`,
-                padding: "32px 52px 0",
+                background: t.bgAlt, backdropFilter: t.blur, WebkitBackdropFilter: t.blur,
+                borderBottom: `1px solid ${t.border}`,
+                padding: isMobile ? "20px 18px 0" : "30px 48px 0",
               }}>
-                <div style={{ display: "flex", alignItems: "flex-start", gap: 24, marginBottom: 24 }}>
-                  <div style={{ flex: 1 }}>
-                    <div style={{ display: "flex", alignItems: "center", gap: 8, marginBottom: 12 }}>
-                      <Label style={{ color: G.text3 }}>{mod.code}</Label>
-                      <Pill color={mod.tagColor}>{mod.tag}</Pill>
-                      <Pill color={G.text3} style={{ background: G.glass1, borderColor: G.border, color: G.text3 }}>{mod.difficulty}</Pill>
-                      <Pill color={G.text3} style={{ background: G.glass1, borderColor: G.border, color: G.text3 }}>{mod.duration}</Pill>
+                {!isMobile && (
+                  <button onClick={() => { setActiveModule(null); setActiveSection("dashboard"); }}
+                    style={{ fontSize:12, color:t.accent, fontWeight:600, marginBottom:16, display:"flex", alignItems:"center", gap:4 }}>
+                    ← Back to Dashboard
+                  </button>
+                )}
+                <div style={{ display:"flex", alignItems:"flex-start", gap:20, marginBottom:20 }}>
+                  <div style={{ flex:1 }}>
+                    <div style={{ display:"flex", alignItems:"center", gap:8, marginBottom:10, flexWrap:"wrap" }}>
+                      <Label t={t}>{mod.code}</Label>
+                      <Pill t={t}>{mod.tag}</Pill>
+                      <Pill t={t}>{mod.difficulty}</Pill>
+                      <Pill t={t}>{mod.duration}</Pill>
                     </div>
-                    <h1 style={{ fontSize: 42, fontWeight: 800, letterSpacing: -1.2, color: G.text1, lineHeight: 1.05 }}>
+                    <h1 style={{ fontSize: isMobile ? 28 : 40, fontWeight:800, letterSpacing:-1, color:t.text1, lineHeight:1.05 }}>
                       <Calligraph>{mod.title}</Calligraph>
                     </h1>
                   </div>
-                  <div style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: 6, paddingTop: 8 }}>
-                    <div style={{ position: "relative" }}>
-                      <ProgressRing percent={pct} size={64} stroke={3.5} />
-                      <span style={{
-                        position: "absolute", inset: 0, display: "flex", alignItems: "center", justifyContent: "center",
-                        fontSize: 12, fontWeight: 700, color: pct === 100 ? G.green : G.accent,
-                      }}>
-                        <Calligraph variant="number">{String(pct)}</Calligraph>%
-                      </span>
-                    </div>
+                  <div style={{ position:"relative", flexShrink:0, paddingTop:4 }}>
+                    <ProgressRing percent={pct} size={isMobile ? 52 : 62} stroke={3} t={t} />
+                    <span style={{ position:"absolute", inset:0, display:"flex", alignItems:"center", justifyContent:"center", fontSize:isMobile ? 10 : 12, fontWeight:700, color: pct===100 ? t.green : t.accent }}>
+                      <Calligraph variant="number">{String(pct)}</Calligraph>%
+                    </span>
                   </div>
                 </div>
 
-                {/* Tabs */}
-                <div style={{ display: "flex", gap: 2 }}>
-                  {["overview", "tools", "resources", "assignments"].map(tab => (
-                    <button
-                      key={tab}
-                      className={`glass-hover ${activeTab === tab ? "tab-active" : ""}`}
-                      onClick={() => setActiveTab(tab)}
-                      style={{
-                        padding: "10px 20px",
-                        borderRadius: "8px 8px 0 0",
-                        fontSize: 12, fontWeight: 600, letterSpacing: 0.4,
-                        color: activeTab === tab ? G.accent : G.text2,
-                        textTransform: "capitalize",
-                        background: activeTab === tab ? "rgba(245,166,35,0.10)" : "transparent",
-                        border: `1px solid ${activeTab === tab ? G.accentBorder : "transparent"}`,
-                        borderBottom: "none",
-                      }}
-                    >
-                      {tab}
-                    </button>
+                {/* Tabs — horizontally scrollable on mobile */}
+                <div style={{ display:"flex", gap:2, overflowX:"auto", paddingBottom:0, scrollbarWidth:"none" }}>
+                  {["overview","tools","resources","assignments"].map(tab => (
+                    <button key={tab} onClick={() => setActiveTab(tab)} style={{
+                      padding: isMobile ? "8px 14px" : "9px 18px",
+                      borderRadius:"8px 8px 0 0", whiteSpace:"nowrap",
+                      fontSize:12, fontWeight:600, letterSpacing:0.3,
+                      color: activeTab===tab ? t.accent : t.text2,
+                      background: activeTab===tab ? t.accentBg : "transparent",
+                      borderTop: `1px solid ${activeTab===tab ? t.accentBorder : "transparent"}`,
+                      borderLeft: `1px solid ${activeTab===tab ? t.accentBorder : "transparent"}`,
+                      borderRight: `1px solid ${activeTab===tab ? t.accentBorder : "transparent"}`,
+                      borderBottom: "none",
+                      transition:"background 0.15s, color 0.15s",
+                      textTransform:"capitalize",
+                    }}>{tab}</button>
                   ))}
                 </div>
               </div>
 
               {/* Tab content */}
-              <div style={{ padding: "38px 52px" }}>
+              <div style={{ padding: isMobile ? "24px 18px" : "36px 48px" }}>
 
                 {activeTab === "overview" && (
-                  <div style={{ maxWidth: 680 }}>
-                    <p style={{ fontSize: 15, color: G.text2, lineHeight: 1.72, marginBottom: 26 }}>{mod.description}</p>
-
-                    <Glass style={{
-                      padding: "18px 22px", marginBottom: 28,
-                      borderLeft: `3px solid ${mod.tagColor}`,
-                      borderRadius: `0 ${G.radiusSm} ${G.radiusSm} 0`,
-                      background: `${mod.tagColor}0a`,
-                      borderColor: G.border,
+                  <div style={{ maxWidth:660 }}>
+                    <p style={{ fontSize:14.5, color:t.text2, lineHeight:1.72, marginBottom:22 }}>{mod.description}</p>
+                    <div style={{
+                      padding:"16px 20px", marginBottom:22, borderRadius:"0 12px 12px 0",
+                      background: t.accentBg,
+                      backdropFilter: t.blur, WebkitBackdropFilter: t.blur,
+                      borderTop: `1px solid ${t.accentBorder}`,
+                      borderRight: `1px solid ${t.accentBorder}`,
+                      borderBottom: `1px solid ${t.accentBorder}`,
+                      borderLeft: `3px solid ${t.accent}`,
                     }}>
-                      <p style={{ fontSize: 13.5, color: G.text1, lineHeight: 1.65, fontStyle: "italic" }}>{mod.highlight}</p>
-                    </Glass>
-
-                    <Glass style={{ padding: 24, marginBottom: 30 }}>
-                      <Label style={{ display: "block", marginBottom: 10 }}>You walk away with</Label>
-                      <div style={{ fontSize: 14, color: G.text1, lineHeight: 1.65 }}>{mod.outcome}</div>
-                    </Glass>
-
-                    <div style={{ display: "flex", gap: 12 }}>
-                      <button
-                        onClick={() => setActiveTab("assignments")}
-                        style={{
-                          background: `linear-gradient(135deg, ${mod.tagColor}, ${mod.tagColor}bb)`,
-                          color: "#000", padding: "11px 24px", borderRadius: G.radiusSm,
-                          fontSize: 12, fontWeight: 700, letterSpacing: 0.5,
-                          boxShadow: `0 4px 20px ${mod.tagColor}40`,
-                          transition: "opacity 0.2s",
-                        }}
-                      >
+                      <p style={{ fontSize:13.5, color:t.text1, lineHeight:1.65, fontStyle:"italic" }}>{mod.highlight}</p>
+                    </div>
+                    <GlassCard t={t} style={{ padding:22, marginBottom:26 }}>
+                      <Label t={t} style={{ display:"block", marginBottom:8 }}>You walk away with</Label>
+                      <div style={{ fontSize:13.5, color:t.text1, lineHeight:1.65 }}>{mod.outcome}</div>
+                    </GlassCard>
+                    <div style={{ display:"flex", gap:10, flexWrap:"wrap" }}>
+                      <button onClick={() => setActiveTab("assignments")} style={{
+                        background: t.accent, color:"#000", padding:"10px 22px",
+                        borderRadius:9, fontSize:12, fontWeight:700, letterSpacing:0.4,
+                        boxShadow:`0 4px 18px ${t.accentBg}`,
+                      }}>
                         View Assignments →
                       </button>
                       {pct < 100 && (
-                        <button
-                          onClick={markComplete}
-                          style={{
-                            background: G.glass2, color: G.text2,
-                            padding: "11px 24px", borderRadius: G.radiusSm,
-                            fontSize: 12, fontWeight: 600, letterSpacing: 0.3,
-                            border: `1px solid ${G.border}`,
-                            backdropFilter: G.blurLight,
-                            WebkitBackdropFilter: G.blurLight,
-                          }}
-                        >
+                        <button onClick={markComplete} style={{
+                          background:t.glass, color:t.text2, padding:"10px 22px",
+                          borderRadius:9, fontSize:12, fontWeight:600,
+                          border:`1px solid ${t.border}`,
+                          backdropFilter:t.blur, WebkitBackdropFilter:t.blur,
+                        }}>
                           Mark Complete
                         </button>
                       )}
@@ -932,177 +922,77 @@ export default function LMS() {
                 )}
 
                 {activeTab === "tools" && (
-                  <div style={{ maxWidth: 680 }}>
-                    <Label style={{ display: "block", marginBottom: 20 }}>Tools used in this module</Label>
+                  <div style={{ maxWidth:660 }}>
+                    <Label t={t} style={{ display:"block", marginBottom:18 }}>Tools used in this module</Label>
                     {mod.tools.map((tool, i) => (
-                      <a
-                        key={i} href={tool.url} target="_blank" rel="noreferrer"
-                        className="resource-row"
-                        style={{
-                          display: "flex", alignItems: "center", gap: 16,
-                          padding: "15px 18px",
-                          background: G.glass2, border: `1px solid ${G.border}`,
-                          borderRadius: G.radiusSm, marginBottom: 10,
-                          backdropFilter: G.blurLight, WebkitBackdropFilter: G.blurLight,
-                          transition: "background 0.15s",
-                        }}
-                      >
-                        <div style={{
-                          width: 36, height: 36, flexShrink: 0,
-                          background: `${mod.tagColor}15`,
-                          border: `1px solid ${mod.tagColor}30`,
-                          borderRadius: G.radiusXs,
-                          display: "flex", alignItems: "center", justifyContent: "center",
-                          fontSize: 10, fontWeight: 700, color: mod.tagColor,
-                        }}>
-                          {String(i + 1).padStart(2, "0")}
-                        </div>
-                        <div style={{ flex: 1 }}>
-                          <div style={{ fontSize: 13.5, fontWeight: 600, color: G.text1, marginBottom: 3 }}>{tool.name}</div>
-                          <div style={{ fontSize: 12, color: G.text2 }}>{tool.desc}</div>
-                        </div>
-                        <span style={{ fontSize: 10, color: mod.tagColor, fontWeight: 600, flexShrink: 0 }}>Open ↗</span>
-                      </a>
+                      <ResourceRow key={i} href={tool.url} icon={String(i+1).padStart(2,"0")} title={tool.name} sub={tool.desc} actionLabel="Open" t={t} />
                     ))}
                   </div>
                 )}
 
                 {activeTab === "resources" && (
-                  <div style={{ maxWidth: 720 }}>
-                    <div style={{ marginBottom: 34 }}>
-                      <Label style={{ display: "block", marginBottom: 16 }}>▶ Video Tutorials</Label>
-                      {mod.videos.map((v, i) => (
-                        <a
-                          key={i} href={v.url} target="_blank" rel="noreferrer"
-                          className="resource-row"
-                          style={{
-                            display: "flex", alignItems: "center", gap: 14,
-                            padding: "13px 18px",
-                            background: G.glass2, border: `1px solid ${G.border}`,
-                            borderRadius: G.radiusSm, marginBottom: 8,
-                            backdropFilter: G.blurLight, WebkitBackdropFilter: G.blurLight,
-                            transition: "background 0.15s",
-                          }}
-                        >
-                          <div style={{
-                            width: 34, height: 34, flexShrink: 0,
-                            background: "rgba(239,68,68,0.10)",
-                            border: "1px solid rgba(239,68,68,0.20)",
-                            borderRadius: G.radiusXs,
-                            display: "flex", alignItems: "center", justifyContent: "center", fontSize: 13,
-                          }}>▶</div>
-                          <div style={{ flex: 1 }}>
-                            <div style={{ fontSize: 13, fontWeight: 600, color: G.text1 }}>{v.title}</div>
-                            <div style={{ fontSize: 11.5, color: G.text2, marginTop: 2 }}>By {v.channel}</div>
-                          </div>
-                          <span style={{ fontSize: 10, color: G.text3, fontWeight: 600, flexShrink: 0 }}>Watch ↗</span>
-                        </a>
-                      ))}
-                    </div>
-                    <div>
-                      <Label style={{ display: "block", marginBottom: 16 }}>◈ Docs & Written Guides</Label>
-                      {mod.docs.map((d, i) => (
-                        <a
-                          key={i} href={d.url} target="_blank" rel="noreferrer"
-                          className="resource-row"
-                          style={{
-                            display: "flex", alignItems: "center", gap: 14,
-                            padding: "13px 18px",
-                            background: G.glass2, border: `1px solid ${G.border}`,
-                            borderRadius: G.radiusSm, marginBottom: 8,
-                            backdropFilter: G.blurLight, WebkitBackdropFilter: G.blurLight,
-                            transition: "background 0.15s",
-                          }}
-                        >
-                          <div style={{
-                            width: 34, height: 34, flexShrink: 0,
-                            background: "rgba(94,159,255,0.10)",
-                            border: "1px solid rgba(94,159,255,0.20)",
-                            borderRadius: G.radiusXs,
-                            display: "flex", alignItems: "center", justifyContent: "center", fontSize: 13,
-                          }}>📄</div>
-                          <div style={{ flex: 1 }}>
-                            <div style={{ fontSize: 13, fontWeight: 600, color: G.text1 }}>{d.title}</div>
-                          </div>
-                          <span style={{ fontSize: 10, color: G.text3, fontWeight: 600, flexShrink: 0 }}>Read ↗</span>
-                        </a>
-                      ))}
-                    </div>
+                  <div style={{ maxWidth:700 }}>
+                    <Label t={t} style={{ display:"block", marginBottom:14 }}>▶ Video Tutorials</Label>
+                    {mod.videos.map((v, i) => (
+                      <ResourceRow key={i} href={v.url} icon="▶" title={v.title} sub={`By ${v.channel}`} actionLabel="Watch" t={t} />
+                    ))}
+                    <Label t={t} style={{ display:"block", margin:"22px 0 14px" }}>◈ Docs & Written Guides</Label>
+                    {mod.docs.map((d, i) => (
+                      <ResourceRow key={i} href={d.url} icon="📄" title={d.title} actionLabel="Read" t={t} />
+                    ))}
                   </div>
                 )}
 
                 {activeTab === "assignments" && (
-                  <div style={{ maxWidth: 680 }}>
-                    <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 22 }}>
-                      <Label>Activities & Assignments</Label>
-                      <span style={{ fontSize: 12, fontWeight: 600, color: pct === 100 ? G.green : G.accent }}>
-                        <Calligraph variant="number">
-                          {String(mod.assignments.filter((_, i) => p[`a_${i}`]).length)}
-                        </Calligraph>
-                        /{mod.assignments.length} done
+                  <div style={{ maxWidth:660 }}>
+                    <div style={{ display:"flex", justifyContent:"space-between", alignItems:"center", marginBottom:20 }}>
+                      <Label t={t}>Activities & Assignments</Label>
+                      <span style={{ fontSize:12, fontWeight:700, color: pct===100 ? t.green : t.accent }}>
+                        <Calligraph variant="number">{String(mod.assignments.filter((_,i) => p[`a_${i}`]).length)}</Calligraph>/{mod.assignments.length} done
                       </span>
                     </div>
-
                     {mod.assignments.map((a, i) => {
                       const done = !!p[`a_${i}`];
                       return (
-                        <Glass
-                          key={i}
-                          onClick={() => toggleAssignment(i)}
-                          style={{
-                            display: "flex", alignItems: "flex-start", gap: 16,
-                            padding: "18px 20px", marginBottom: 10, cursor: "pointer",
-                            background: done ? G.greenDim : G.glass2,
-                            borderColor: done ? G.greenBorder : G.border,
-                          }}
-                        >
+                        <GlassCard key={i} t={t} onClick={() => toggleAssignment(i)} style={{
+                          display:"flex", alignItems:"flex-start", gap:14,
+                          padding:"16px 18px", marginBottom:8,
+                          background: done ? t.greenBg : t.glass,
+                          boxShadow: `${t.shadow}, inset 0 0 0 1px ${done ? t.greenBorder : t.border}`,
+                        }}>
                           <div style={{
-                            width: 22, height: 22, minWidth: 22, borderRadius: 6,
-                            border: `1.5px solid ${done ? G.green : G.border}`,
-                            background: done ? G.green : "transparent",
-                            display: "flex", alignItems: "center", justifyContent: "center",
-                            fontSize: 11, marginTop: 1,
-                            transition: "all 0.2s ease",
-                            color: "#000",
-                          }}>
-                            {done && "✓"}
-                          </div>
+                            width:20, height:20, minWidth:20, borderRadius:6, marginTop:1,
+                            border:`1.5px solid ${done ? t.green : t.border}`,
+                            background: done ? t.green : "transparent",
+                            display:"flex", alignItems:"center", justifyContent:"center",
+                            fontSize:11, color:"#000",
+                            transition:"all 0.2s",
+                          }}>{done && "✓"}</div>
                           <div>
-                            <Label style={{ display: "block", marginBottom: 5, color: G.text3 }}>Task {String(i + 1).padStart(2, "0")}</Label>
-                            <div style={{
-                              fontSize: 13.5, color: done ? G.text3 : G.text1,
-                              lineHeight: 1.6, textDecoration: done ? "line-through" : "none",
-                            }}>{a}</div>
+                            <Label t={t} style={{ display:"block", marginBottom:4 }}>Task {String(i+1).padStart(2,"0")}</Label>
+                            <div style={{ fontSize:13, color: done ? t.text3 : t.text1, lineHeight:1.6, textDecoration: done ? "line-through" : "none" }}>{a}</div>
                           </div>
-                        </Glass>
+                        </GlassCard>
                       );
                     })}
 
                     {pct === 100 && (
-                      <Glass style={{
-                        padding: 28, marginTop: 18, textAlign: "center",
-                        background: G.greenDim, borderColor: G.greenBorder,
-                      }}>
-                        <div style={{ fontSize: 32, marginBottom: 10 }}>⚡</div>
-                        <div style={{ fontSize: 20, fontWeight: 800, color: G.green, letterSpacing: -0.5, marginBottom: 6 }}>
-                          Module Complete
-                        </div>
-                        <div style={{ fontSize: 13, color: G.text2 }}>You've completed all assignments for {mod.title}</div>
-                      </Glass>
+                      <GlassCard t={t} style={{ padding:24, marginTop:16, textAlign:"center", background:t.greenBg, boxShadow:`${t.shadow}, inset 0 0 0 1px ${t.greenBorder}` }}>
+                        <div style={{ fontSize:28, marginBottom:8 }}>⚡</div>
+                        <div style={{ fontSize:18, fontWeight:800, color:t.green, letterSpacing:-0.4, marginBottom:4 }}>Module Complete</div>
+                        <div style={{ fontSize:12.5, color:t.text2 }}>All assignments done for {mod.title}</div>
+                      </GlassCard>
                     )}
 
                     {mod.id < 9 && (
-                      <button
-                        onClick={() => openModule(MODULES[mod.id])}
-                        style={{
-                          marginTop: 14, width: "100%",
-                          background: G.glass2, color: G.text2,
-                          padding: "12px 20px", borderRadius: G.radiusSm,
-                          border: `1px solid ${G.border}`, fontSize: 12, fontWeight: 600,
-                          backdropFilter: G.blurLight, WebkitBackdropFilter: G.blurLight,
-                          transition: "background 0.15s",
-                        }}
-                      >
+                      <button onClick={() => openModule(MODULES[mod.id])} style={{
+                        marginTop:12, width:"100%",
+                        background:t.glass, color:t.text2,
+                        padding:"11px 18px", borderRadius:9,
+                        border:`1px solid ${t.border}`, fontSize:12, fontWeight:600,
+                        backdropFilter:t.blur, WebkitBackdropFilter:t.blur,
+                        transition:"background 0.15s",
+                      }}>
                         Next Module: {MODULES[mod.id].title} →
                       </button>
                     )}
@@ -1113,82 +1003,80 @@ export default function LMS() {
           );
         })()}
 
-        {/* COMMUNITY ──────────────────────────────────────────────────────── */}
+        {/* COMMUNITY */}
         {activeSection === "community" && (
-          <div className="fade-up" style={{ padding: "44px 52px" }}>
-            <Label style={{ color: G.accent, display: "block", marginBottom: 10 }}>Connect</Label>
-            <h1 style={{ fontSize: 40, fontWeight: 800, letterSpacing: -1, color: G.text1, marginBottom: 10 }}>
+          <div className="page" style={{ padding: isMobile ? "24px 18px" : "44px 48px" }}>
+            <Label t={t} accent style={{ display:"block", marginBottom:10 }}>Connect</Label>
+            <h1 style={{ fontSize: isMobile ? 32 : 40, fontWeight:800, letterSpacing:-1, color:t.text1, marginBottom:10 }}>
               <Calligraph>Community</Calligraph>
             </h1>
-            <p style={{ fontSize: 14, color: G.text2, marginBottom: 44, maxWidth: 480, lineHeight: 1.65 }}>
-              Share your progress, get feedback, find collaborators. The 3D art community is large, supportive, and always looking for serious learners.
+            <p style={{ fontSize:14, color:t.text2, marginBottom:36, maxWidth:460, lineHeight:1.65 }}>
+              Share your progress, get feedback, find collaborators. The 3D art community is large and supportive.
             </p>
-            <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill,minmax(300px,1fr))", gap: 14 }}>
+            <div style={{ display:"grid", gridTemplateColumns: isMobile ? "1fr" : "repeat(auto-fill,minmax(290px,1fr))", gap:12 }}>
               {COMMUNITY.map((c, i) => (
-                <Glass key={i} hover as="a" href={c.url} target="_blank" rel="noreferrer" style={{ display: "block", padding: 24 }}>
-                  <div style={{ fontSize: 28, marginBottom: 12 }}>{c.icon}</div>
-                  <div style={{ fontSize: 15, fontWeight: 700, color: G.text1, marginBottom: 8 }}>{c.name}</div>
-                  <div style={{ fontSize: 12.5, color: G.text2, lineHeight: 1.55, marginBottom: 16 }}>{c.desc}</div>
-                  <span style={{ fontSize: 11, fontWeight: 600, color: G.accent }}>Join ↗</span>
-                </Glass>
+                <GlassCard key={i} t={t} as="a" href={c.url} target="_blank" rel="noreferrer" style={{ display:"block", padding:22 }}>
+                  <div style={{ fontSize:26, marginBottom:10 }}>{c.icon}</div>
+                  <div style={{ fontSize:15, fontWeight:700, color:t.text1, marginBottom:6 }}>{c.name}</div>
+                  <div style={{ fontSize:12.5, color:t.text2, lineHeight:1.55, marginBottom:14 }}>{c.desc}</div>
+                  <span style={{ fontSize:11, fontWeight:600, color:t.accent }}>Join ↗</span>
+                </GlassCard>
               ))}
             </div>
           </div>
         )}
 
-        {/* LEARNING PATHS ─────────────────────────────────────────────────── */}
+        {/* LEARNING PATHS */}
         {activeSection === "resources" && (
-          <div className="fade-up" style={{ padding: "44px 52px" }}>
-            <Label style={{ color: G.accent, display: "block", marginBottom: 10 }}>Foundations</Label>
-            <h1 style={{ fontSize: 40, fontWeight: 800, letterSpacing: -1, color: G.text1, marginBottom: 10 }}>
+          <div className="page" style={{ padding: isMobile ? "24px 18px" : "44px 48px" }}>
+            <Label t={t} accent style={{ display:"block", marginBottom:10 }}>Foundations</Label>
+            <h1 style={{ fontSize: isMobile ? 32 : 40, fontWeight:800, letterSpacing:-1, color:t.text1, marginBottom:10 }}>
               <Calligraph>Learning Paths</Calligraph>
             </h1>
-            <p style={{ fontSize: 14, color: G.text2, marginBottom: 44, maxWidth: 520, lineHeight: 1.65 }}>
-              The best free educators to build your Blender foundation before and alongside this course. Ordered beginner → advanced.
+            <p style={{ fontSize:14, color:t.text2, marginBottom:36, maxWidth:500, lineHeight:1.65 }}>
+              The best free educators for your Blender foundation. Ordered beginner → advanced.
             </p>
-
-            <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill,minmax(320px,1fr))", gap: 14, marginBottom: 48 }}>
+            <div style={{ display:"grid", gridTemplateColumns: isMobile ? "1fr" : "repeat(auto-fill,minmax(300px,1fr))", gap:12, marginBottom:40 }}>
               {LEARNING_PATHS.map((lp, i) => (
-                <Glass key={i} hover as="a" href={lp.url} target="_blank" rel="noreferrer" style={{ display: "block", padding: 24 }}>
-                  <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", marginBottom: 10 }}>
-                    <div style={{ fontSize: 15, fontWeight: 700, color: G.text1 }}>{lp.name}</div>
-                    <Pill color={G.blue} style={{ marginLeft: 8, flexShrink: 0 }}>{lp.level}</Pill>
+                <GlassCard key={i} t={t} as="a" href={lp.url} target="_blank" rel="noreferrer" style={{ display:"block", padding:22 }}>
+                  <div style={{ display:"flex", justifyContent:"space-between", alignItems:"flex-start", marginBottom:8 }}>
+                    <div style={{ fontSize:14, fontWeight:700, color:t.text1 }}>{lp.name}</div>
+                    <Pill t={t} style={{ marginLeft:8, flexShrink:0 }}>{lp.level}</Pill>
                   </div>
-                  <div style={{ fontSize: 12.5, color: G.text2, lineHeight: 1.55, marginBottom: 16 }}>{lp.desc}</div>
-                  <span style={{ fontSize: 11, fontWeight: 600, color: G.blue }}>Visit ↗</span>
-                </Glass>
+                  <div style={{ fontSize:12.5, color:t.text2, lineHeight:1.55, marginBottom:14 }}>{lp.desc}</div>
+                  <span style={{ fontSize:11, fontWeight:600, color:t.accent }}>Visit ↗</span>
+                </GlassCard>
               ))}
             </div>
 
-            {/* Recommended order */}
-            <Glass style={{ padding: 32 }}>
-              <Label style={{ color: G.accent, display: "block", marginBottom: 20 }}>⚡ Recommended Learning Order</Label>
+            <GlassCard t={t} style={{ padding: isMobile ? 22 : 30 }}>
+              <Label t={t} accent style={{ display:"block", marginBottom:18 }}>⚡ Recommended Learning Order</Label>
               {[
-                { step: "01", action: "Blender Guru Donut Series", note: "Interface, core tools, absolute beginner start" },
-                { step: "02", action: "Grant Abbitt — Get Good at Blender", note: "Fundamentals reinforcement, game-art focus" },
-                { step: "03", action: "Start FORGE 3D Module 1–2", note: "AI concept + 3D generation while learning Blender basics" },
-                { step: "04", action: "Joey Carlino — Character from Scratch", note: "Character modeling foundation" },
-                { step: "05", action: "FORGE 3D Modules 3–6", note: "Sculpt, retopo, UV, bake with your own character" },
-                { step: "06", action: "CGDive — Rigging Learning Path", note: "Deep rigging before attempting Module 8" },
-                { step: "07", action: "FORGE 3D Modules 7–9", note: "Texture, rig, export — the full finish line" },
+                { step:"01", action:"Blender Guru Donut Series", note:"Interface, core tools, absolute beginner start" },
+                { step:"02", action:"Grant Abbitt — Get Good at Blender", note:"Fundamentals reinforcement, game-art focus" },
+                { step:"03", action:"Start FORGE 3D Module 1–2", note:"AI concept + 3D generation while learning basics" },
+                { step:"04", action:"Joey Carlino — Character from Scratch", note:"Character modeling foundation" },
+                { step:"05", action:"FORGE 3D Modules 3–6", note:"Sculpt, retopo, UV, bake with your own character" },
+                { step:"06", action:"CGDive — Rigging Learning Path", note:"Deep rigging before attempting Module 8" },
+                { step:"07", action:"FORGE 3D Modules 7–9", note:"Texture, rig, export — the full finish line" },
               ].map((s, i) => (
-                <div key={i} style={{
-                  display: "flex", gap: 22, padding: "14px 0",
-                  borderBottom: i < 6 ? `1px solid ${G.border}` : "none",
-                }}>
-                  <div style={{ fontSize: 26, fontWeight: 800, color: G.accentDim, minWidth: 40, letterSpacing: -1 }}>
+                <div key={i} style={{ display:"flex", gap:18, padding:"12px 0", borderBottom: i<6 ? `1px solid ${t.border}` : "none" }}>
+                  <div style={{ fontSize:22, fontWeight:800, color:t.accentBg, minWidth:32, letterSpacing:-1 }}>
                     <Calligraph variant="number">{s.step}</Calligraph>
                   </div>
                   <div>
-                    <div style={{ fontSize: 14, fontWeight: 600, color: G.text1 }}>{s.action}</div>
-                    <div style={{ fontSize: 12, color: G.text2, marginTop: 3 }}>{s.note}</div>
+                    <div style={{ fontSize:13.5, fontWeight:600, color:t.text1 }}>{s.action}</div>
+                    <div style={{ fontSize:12, color:t.text2, marginTop:2 }}>{s.note}</div>
                   </div>
                 </div>
               ))}
-            </Glass>
+            </GlassCard>
           </div>
         )}
       </main>
+
+      {/* Mobile bottom nav */}
+      {isMobile && <MobileNav />}
     </div>
   );
 }
