@@ -571,23 +571,17 @@ export default function LMS() {
       );
     }
     return (
-      <GlassCard t={t} onClick={() => openModule(mod)} style={{ padding: 22, position: "relative", overflow: "hidden" }}>
-        {pct === 100 && (
-          <div style={{
-            position: "absolute", top: 14, right: 14,
-            fontSize: 10, fontWeight: 600, color: t.green,
-            background: t.greenBg, border: `1px solid ${t.greenBorder}`,
-            padding: "2px 8px", borderRadius: 20,
-          }}>Complete</div>
-        )}
+      <GlassCard t={t} onClick={() => openModule(mod)} style={{ padding: 22 }}>
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", marginBottom: 14 }}>
-          <div>
+          <div style={{ flex: 1, minWidth: 0, paddingRight: 12 }}>
             <Label t={t} style={{ display: "block", marginBottom: 5 }}>{mod.code}</Label>
             <div style={{ fontSize: 16, fontWeight: 700, color: t.text1, lineHeight: 1.2 }}>{mod.title}</div>
           </div>
-          <div style={{ position: "relative" }}>
+          <div style={{ position: "relative", flexShrink: 0 }}>
             <ProgressRing percent={pct} size={44} stroke={2.5} t={t} />
-            <span style={{ position:"absolute", inset:0, display:"flex", alignItems:"center", justifyContent:"center", fontSize:9, fontWeight:700, color: pct===100 ? t.green : t.text3 }}>{pct}%</span>
+            <span style={{ position:"absolute", inset:0, display:"flex", alignItems:"center", justifyContent:"center", fontSize:9, fontWeight:700, color: pct===100 ? t.green : t.text3 }}>
+              {pct}%
+            </span>
           </div>
         </div>
         <p style={{ fontSize: 12.5, color: t.text2, lineHeight: 1.55, marginBottom: 16, minHeight: 48 }}>
